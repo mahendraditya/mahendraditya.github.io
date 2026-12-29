@@ -97,3 +97,21 @@ h1 {
   color: #777;
   margin-top: -0.5rem;
 }
+
+.slide-list {
+  list-style: none;
+  padding: 0;
+}
+
+.slide-list li {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.slide-day {
+  font-weight: bold;
+  width: 4rem;
+  flex-shrink: 0;
+}
